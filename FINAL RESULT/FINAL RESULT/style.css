@@ -1,0 +1,313 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+:root{
+    --deep-blue: #1a365d;
+    --gold: #d4af37;
+    --black: #2d3748;
+    --light-gold: #f7ef8a;
+    --red: #e53e3e;
+    --light-bg: #f8f9fa;
+    --text: #4a5568;
+    --border: #e9e8b7a0;
+    --white:rgba(255, 255, 255, 0.85);
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* Nav Bar */
+nav{
+    width: 100%;
+    height: 50px;
+    /* background-color: rgb(41, 40, 28); */
+    background-color: black;
+    display: flex;
+    justify-content:space-between ;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+} 
+nav .bigname{
+    padding: 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav .bigname img{
+    margin-right: 1.4rem;
+}
+nav .bigname a{
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 1.8rem;
+    color: gold;
+    font-weight: 1000;
+    border-bottom: 3px solid gold;
+    border-radius: 15px;
+    text-decoration: none;
+    
+}
+nav div ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    
+}
+nav div ul li{
+    padding: 10px 30px;
+}
+nav div ul li a{
+    position: relative;
+    padding:7px 10px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    transition: 0.5s all;
+    font-size: 1.5rem;
+}
+nav div ul li a:hover{
+    color: gold;
+}
+nav div ul li a span{
+    position: absolute;
+    content:'';
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-bottom: 3px solid gold;
+    border-radius: 15px;
+    transform: scale(0) translateY(50px);
+    transition: 0.5s all;
+    opacity: 0;
+}
+nav div ul li a:hover span{
+    opacity: 1;
+    transform: scale(1) translateY(0);
+}
+/* Intro */
+.intro-section{
+    background-color:antiquewhite;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.intro{
+    display: flex;
+    flex-direction: column;
+}
+.intro span:nth-of-type(1){
+    font-size: 6rem;
+    font-weight: 500;
+}
+.intro span:nth-of-type(2){
+    margin-left: 100px;
+    font-size: 5rem;
+    font-weight: 500;
+}
+.intro-section p{
+    padding-top: 30px;
+    padding-bottom: 30px;
+    font-size: 1.5rem;
+}
+.intro-section a{
+    font-size: 1.2rem;
+    text-decoration: none;
+    color: black;
+    border-radius: 80px;
+    border: 2px solid black;
+    width: 200px;
+    height: 50px;
+    padding-left:65px ;
+    padding-top: 13px;
+    position: relative;
+    overflow: hidden;
+    transition: 0.5s;
+    z-index: 1;
+}
+.intro-section a::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    z-index: -1;
+    background-color:var(--gold) ;
+    transition: 0.5s;
+}
+.intro-section a:hover::before{
+    width: 100%;
+}
+.intro-section a:hover{
+    color: black;
+}
+/* team section */
+
+.team-section{
+    height: 100vh;
+    background-color: var(--deep-blue);
+    color: var(--white);
+    padding-left: 100px;
+}
+.team h2{
+    font-size: 3rem;
+    padding-top: 25px;
+    padding-bottom: 10px;
+}
+.team h3{
+    font-size: 2rem;
+    padding-bottom:10px ;
+    
+}
+.team p{
+    width: 900px;
+    padding-top:5px;
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+    line-height: 1.5;
+    animation: scroll;
+    animation-timeline: view();
+    animation-range: entry 0 cover 50%;
+}
+.autoShow{
+    animation: text-appear both;
+    animation-timeline: view();
+    animation-range: entry 20% cover 100vh;
+}
+@keyframes text-appear{
+    from{
+        opacity: 0;
+        transform: translateY(90px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.photo{
+    width: 100%;
+    display: flex;
+    margin-top: 90px;
+    gap: 90px;
+    animation: scroll;
+    animation-timeline: view();
+    animation-range: entry 0 cover 50%;
+}
+@keyframes scroll{
+    from{
+        scale:0.5;
+    }
+    to{
+        opacity: 1;
+        scale: 1;
+    }
+} 
+.photo p{
+    width: 750px ;
+    font-size: 1.2rem;
+}
+/* review section */
+.review{
+    height: 600px;
+    background-color: antiquewhite;
+    padding-left: 65px;
+    display: flex;
+    gap: 100px;
+}
+.review div{
+    margin-left: 35px;
+    padding-top: 180px;
+    
+}
+.review div span{
+    font-size: 5rem;
+    animation: tag;
+    animation-timeline: view();
+    animation-range: entry 0 cover 50%;
+}
+@keyframes tag{
+    from{
+        opacity: 0;
+        transform: translateY(100px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.review p{
+    width: 300px;
+    font-size: 1.1rem;
+    margin-top: 30px;
+    animation: tag;
+    animation-timeline: view();
+    animation-range: entry 0 cover 50%;
+}
+/* why choose us */
+.heading{
+    height:900px;
+    background-color:var(--deep-blue);
+    color: var(--white);
+    padding-left: 100px;
+}
+.heading div{
+    width: 90%;
+    border-bottom: 1px solid var(--white);
+    padding-top: 40px;
+    padding-bottom: 90px;
+    display: flex;
+    justify-content: space-between;
+
+    animation: scroll;
+    animation-timeline: view();
+    animation-range: entry 0 cover 50%;
+} 
+.heading div:nth-of-type(1){
+    font-size: 3rem;
+    padding-top: 90px;
+    padding-bottom: 50px;
+}
+.heading p{
+    font-size: 1.3rem;
+}
+
+/* footer section */
+.footer {
+    
+    background: var(--deep-blue);
+    color: white;
+    padding: 3rem 0 1rem 6rem;
+    border-top: 3px solid var(--gold);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+    margin-left: 230px;
+}
+
+.footer-section h3,
+.footer-section h4 {
+    margin-bottom: 1rem;
+    color: var(--gold);
+}
+
+.footer-section p {
+    color: #cbd5e0;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid #4a5568;
+    color: #cbd5e0;
+}

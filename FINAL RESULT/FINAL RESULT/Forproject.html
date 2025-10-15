@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Significance</title>
+    <link rel="icon" type="image/png" href="photo_2025-10-15_00-39-33.png">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: #1a365d;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            
+        }
+        nav{
+            width: 100%;
+            height: 50px;
+            background-color: black;
+            display: flex;
+            justify-content:space-between ;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            z-index: 1;
+        } 
+        nav .bigname{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            /* background-color: red; */
+            
+        }
+        nav .bigname img{
+            margin-left: 3.3rem;
+        }
+        nav .bigname a{
+            margin-right: 5rem;
+            padding-left: 10px;
+            padding-right: 10px;
+            font-size: 1.9rem;
+            color: gold;
+            font-weight: 1000;
+            border-bottom: 3px solid gold;
+            border-radius: 15px;
+            text-decoration: none;
+
+        }
+        nav .need{
+            width: 60%;
+        }
+        nav .need ul{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            list-style: none;
+            
+            /* background-color: red; */
+            
+        }
+        nav .need ul li{
+            padding: 10px 30px;
+        }
+        nav .need ul li a{
+            position: relative;
+            padding:7px 10px;
+            text-decoration: none;
+            color: rgb(255, 255, 255);
+            transition: 0.5s all;
+            font-size: 1.5rem;
+        }
+        nav .need ul li a:hover{
+            color: gold;
+        }
+        nav .need ul li a span{
+            position: absolute;
+            content:'';
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-bottom: 3px solid gold;
+            border-radius: 15px;
+            transform: scale(0) translateY(50px);
+            transition: 0.5s all;
+            opacity: 0;
+        }
+        nav .need ul li a:hover span{
+            opacity: 1;
+            transform: scale(1) translateY(0);
+        }
+                /* FIRST  */
+        section:nth-of-type(1){
+            width: 100%;
+            height: 1100px;
+            /* background-color: brown; */
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+
+            
+        }
+        h1{
+            width: 200px;
+
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 2.5rem;
+            cursor: progress;
+        }
+
+        h1:hover{
+            border-bottom: 2px solid black;
+        }
+       
+        /* SECOND */
+        section:nth-of-type(2){
+            width: 100%;
+            height: 750px;
+            /* background-color: brown; */
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+      
+
+        /* THIRD */
+        section:nth-of-type(3){
+             width: 100%;
+            height: 750px;
+            /* background-color: brown; */
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        /* FOURTH */
+        section:nth-of-type(4){
+             width: 100%;
+            height: 750px;
+            /* background-color: brown; */
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        h2{
+            width: 200px;
+
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 2.5rem;
+            cursor: progress;
+            
+        }
+        h2:hover{
+            border-bottom: 2px solid black;
+        }
+
+        .container{  
+            width: 1100px;
+            height: 340px;
+            /* background-color: blue; */
+        }
+
+        
+
+        #write{
+            width: 525px;
+            height: 200px;
+            /* background-color: black; */
+            position: absolute;
+            backdrop-filter: blur(10px);
+            transition: all 1s;
+            color:white;
+            font-size: 1.3rem;
+
+            transform: translateY(600px);
+        }
+
+        div{
+            width: 600px;
+            height: 320px;
+            /* background-color: white; */
+            gap: 20px;
+            overflow: hidden;
+
+            display: flex;
+            justify-content: center;
+            /* align-items: center; */
+            position: relative;
+           border-radius: 10px;
+        }  
+
+        #places1:hover #write{
+            transform: translateY(120px);
+            border-radius: 15px;
+        }
+        #places2:hover #write{
+            transform: translateY(120px);
+            border-radius: 15px;
+        }
+        #places3:hover #write{
+            transform: translateY(120px);
+            border-radius: 15px;
+        }
+        #places4:hover #write{
+            transform: translateY(120px);
+            border-radius: 15px;
+        }
+        #places5:hover #write{
+            transform: translateY(120px);
+            border-radius: 15px;
+        }
+        #places6:hover #write{
+            transform: translateY(120px);
+            border-radius: 15px;
+        }
+
+        #activity1:hover #write{
+            transform: translateY(120px);
+            border-radius: 15px;
+        }
+        #activity2:hover #write{
+            transform: translateY(120px);
+            border-radius: 15px;
+        }
+        #activity3:hover #write{
+            transform: translateY(120px);
+            border-radius: 15px;
+        }
+        #activity4:hover #write{
+            transform: translateY(120px);
+            border-radius: 15px;
+        }
+
+        #food1:hover #write{
+            transform: translateY(120px);
+            border-radius: 15px;
+        }
+        #food2:hover #write{
+            transform: translateY(120px);
+            border-radius: 15px;
+        }
+        #food3:hover #write{
+            transform: translateY(120px);
+            border-radius: 15px;
+        }
+        #food4:hover #write{
+            transform: translateY(120px);
+            border-radius: 15px;
+        }
+
+        .footer {
+    background: #1a365d;
+    color: white;
+    padding: 3rem 0 1rem;
+    margin-top: 4rem;
+    border-top: 3px solid #d4af37;
+
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+    margin-left: 280px ;
+}
+
+.footer-section h3,
+.footer-section h4 {
+    margin-bottom: 1rem;
+    color: #d4af37;
+}
+
+.footer-section p {
+    color: #cbd5e0;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid #4a5568;
+    color: #cbd5e0;
+}
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="bigname">
+            <img src="photo_2025-10-15_00-39-33.png" alt="" width="60px" height="50px">
+            <a href="index.html">Luminous Thadingyut</a>
+        </div>
+            
+        <div class="need">
+            <ul>
+                <li><a href="index.html">Home <span></span></a></li>
+                <li><a href="aboutthadingyut.html">About <span></span></a></li>
+                <li><a href="Forproject.html">Significance<span></span></a></li>
+                <li><a href="mypage.html">Plan your trip <span></span></a></li>
+            </ul>
+        </div>
+    </nav>
+    <section>
+
+        <h1>Places</h1>
+        <div class="container">
+            <div id="places1">
+                <img src="Shwedagon pagoda.jpg" alt="image" width="100%" height="100%"/>
+                <p id="write"><b>Shwedagon Pagoda</b><br/>The Shwedagon Pagoda is the most sacred Buddhist sides in Myanmar, a repository of religious relics, and a symbol of national identity.<br/>It is belived that shwedagon pagoda was constructed more than 2,600 years ago.<br/>It location is in Yangon.<br/>It is the most Glorious pagoda in Yangon. </p>
+            </div>
+            
+            <div id="places2">
+                <img src="Kyaiktiyo Pagoda.jpg" alt="image" width="100%" height="100%"/>
+                <p id="write"><b>Kyaiktiyo Pagoda</b><br/>A major Buddhist pilgrimage site, believed that is was built on a boulder that is balance by a single strand of Buddha's hair.<br/>A golden rock perfectly balanced on the mountain's edge,have an gravity-defying appearance.<br/>It is the second most important pagoda in myanmar.<br/>It is located in Mon State.</p>
+            </div>
+        </div>
+        <div class="container" >
+            <div id="places3">
+                <img src="Maha Myat Muni Pagoda.jpg" alt="image" width="100%" height="100%"/>
+            <p id="write"><b>Mahar Myat Muni Pagoda</b><br/>A Mahamuni Pagoda lies in its housing of the Mahamuni Buddha image,which is the most highly revered Buddha image in Myanmar and a major pilgrimage site.<br/>It is also seen as an expression of representing the Buddha's life. Also the most ancient Buddha image in Myanmar.<br/>It is located in Mandalay.</p>
+            </div>
+            <div id="places4">
+                <img src="Phaung Daw Oo Pagoda.jpg" alt="image" width="100%" height="100%"/>
+                <p id="write"><b>Phaung Daw Oo Pagoda</b><br/>Phaung Daw Oo Pagoda is one of the most holiest Buddhist sites in Myanmar.<br/>The pagoda is the site of a major annual pagoda festival during which the temple's principal Buddha images are circulated on a royal barge across Inle Lake.<br/>It is located in Inle lake, Shan state.</p>
+            </div>
+        </div>
+        <div class="container">
+            <div id="places5">
+                <img src="Bawdi ta htaung pagoda-fotor-enhance-2025101512033.jpg" alt="image" width="100%" height="100%"/>
+                <p id="write"><b>Mahar Bawdi Ta Htaung Pagoda</b><br/>Bawdi Ta Htaung is a Buddhist religious complex, known for its colossal Buddha statues, including the giant Reclining Buddha and the Standing Buddha, which is the world's second-tallest.<br/>The sites lies in its role as a major pilgrimage destination and a place for spiritual reflection.<br/>It is located in Monywa. </p>
+            </div>
+            <div id="places6">
+                <img src="Bagan-fotor-enhance-2025101511928.jpg" alt="image" width="100%" height="100%"/>
+                <p id="write"><b>Bagan</b><br/>Bagan is the capital of the first Burmese kingdom, a UNESCO World Heritage site, and a vast archaeological zone featuring thousands of Buddhist temples and pagodas.<br/>Today, it remains a sacred landscape and an important cultural center for Theravada Buddhism.<br/>It is an ancient Cities and It is located in the Mandalay region of central Myanmar.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <section> 
+        <h2>Activity</h2>
+        <div class="container">
+            <div id="activity1">
+                <img src="Decorating with candles.jpg" alt="image" width="100%" height="100%"/>
+                <p id="write"><b>Decoration with candles</b><br/> Decorating public building or homes with candles,colorful light bulb and lanterns,pagoda and Illuminating the street with candles creating word and such.<br/> This lights up the darkness and symbolizes the Buddha's descent from heaven.</p>
+            </div>
+            <div id="activity2">
+                <img src="Paying respect to elder.jpg" alt="image" width="100%" height="100%"/>
+                <p id="write"><b>Paying respect to elder</b><br/> Young people pay respect to their parents, teachers, and other elderly relatives by offering them fruits and other gifts, and asking for forgiveness for any wrongdoings throughout the year.<br/>It is to show respect to the elder and to honor them because they have taken care of us.</p>
+            </div>
+        </div>
+        <div class="container">
+            <div id="activity3">
+                <img src="Pagoda.jpg" alt="image" width="100%" height="100%"/>
+                <p id="write"><b>Visiting pagodas and monasteries</b><br/> Buddhists visit religious sites to pray, make offerings of food and water to monks, and pour water over Buddha statues for good luck.<br/>It is also for the Buhhist to take the time to relax and praise Buddha for everything that he has done!.</p>
+            </div>
+            <div id="activity4">
+                <img src="Festival Entertainment.jpg" alt="image" width="100%" height="100%"/>
+                <p id="write"><b>Participating in Festival Entertainment</b><br/>Enjoy traditional shows like zat pwes.Have fun riding priate Boat, ferris wheel, and also can enjoy food from street fairs with food stalls selling traditional snacks.<br/>Setting off fireworks, launching hot-air balloons with fireworks, or playing with firecrackers.Mostly played by children, some teenager and some adult.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Food</h2>
+        <div class="container">
+            <div id="food1">
+                <img src="Bein mont.jpg" alt="image" width="100%" height="100%"/>
+                <p id="write"><b>Bein Mont</b><br/>Bein mont is a traditional Burmese pancake, also known as a "Myanmar street pancake," made from a rice flour batter that is cooked on a griddle.<br/>It have two version sweet and savory versions.<br/>It represents Myanmar's rich street food culture and culinary tradition.</p>
+            </div>
+            <div id="food2">
+                <img src="Thar kway yeik.jpg" alt="image" width="100%" height="100%"/>
+                <p id="write"><b>Thar Kway Yeik</b><br/>Thar Kway Yeik is a popular traditional sweet snack from Myeik, Myanmar, made from a mix of black and white sticky rice, coconut milk, sugar, and salt.<br/>Its role as a festival food, served to guests during ceremonies and festivals, and as a sweet dessert enjoyed after lunch.</p>
+            </div>
+        </div>
+        <div class="container">
+            <div id="food3">
+                <img src="Htamane.jpg" alt="image" width="100%" height="100%"/>
+                <p id="write"><b>Htamane</b><br/>Htamane is a traditional Myanmar savory snack made from seasoned glutinous rice.<br/>It is made with glutinous rice, peanuts, roasted coconut, sesame seeds, and ginger, and is often offered to the Buddha before being shared with family, friends, and neighbors.<br/></p>
+            </div>
+            <div id="food4">
+                <img src="samosa thoke.jpg" alt="image" width="100%" height="100%"/>
+                <p id="write"><b>Samosa Thoke</b><br/>Samosa thoke as a a popular street food that showcases Burmese culinary creativity by deconstructing a familiar snack into a flavorful, texturally diverse salad.<br/>Its role as a staple of Burmese street food culture, combining crisp samosas with fresh vegetables, a tangy broth or dressing, and various spices, making it a beloved and accessible meal.</p>
+            </div>
+        </div>
+    
+    </section>
+
+    <footer class="footer">
+        <span class="container">
+            <span class="footer-content">
+                <span class="footer-section">
+                    <h3>Thadingyut Festival</h3>
+                    <p>Myanmar's Festival of Lights</p>
+                </span>
+                <span class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: info@luminiousthadingyut.com</p>
+                    <p>Phone: +95 09 685 776 038</p>
+                </span>
+            </span>
+            <span class="footer-bottom">
+                <p>&copy; 2025 Thadingyut Festival Guide. All rights reserved.</p>
+            </span>
+        </span>
+    </footer>
+</body>
+</html>
+</body>
+</html>
